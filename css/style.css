@@ -1091,3 +1091,27 @@ body.menu-open .header .logo { width: 56px; margin-left: 0; }
   .header .logo { width: 66px; }
   .header.is-solid .logo { width: 52px; }
 }
+
+/* ---------- Cjenik ---------- */
+.pricelist { max-width: 900px; margin: 0 auto; padding: clamp(80px, 10vw, 150px) var(--pad); }
+.pricelist__intro { text-align: center; max-width: 620px; margin: 0 auto clamp(50px, 6vw, 90px); }
+.pricelist__intro p:not(.eyebrow) { color: var(--ink-soft); font-size: 15px; line-height: 1.8; }
+.pl { margin-bottom: clamp(50px, 6vw, 80px); }
+.pl__title { font-size: 12px; font-weight: 500; letter-spacing: .24em; text-transform: uppercase; margin: 0 0 14px; padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
+.pl__cols, .pl__list--two li { display: grid; grid-template-columns: 1fr 110px 110px; gap: 12px; }
+.pl__cols { font-size: 9.5px; letter-spacing: .22em; text-transform: uppercase; color: var(--muted); padding: 4px 0 8px; }
+.pl__cols span, .pl__list--two .pl__p { text-align: right; }
+.pl__list { list-style: none; margin: 0; padding: 0; }
+.pl__list li { display: flex; justify-content: space-between; gap: 20px; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.pl__list--two li { display: grid; }
+.pl__n { color: var(--ink); }
+.pl__p { color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pl--note .pl__p { color: var(--muted); font-style: italic; }
+.pl__text { color: var(--ink-soft); font-size: 15px; line-height: 1.8; margin: 6px 0 18px; max-width: 640px; }
+.pl--note .btn { margin-top: 30px; }
+.pricelist__foot { text-align: center; font-size: 11px; letter-spacing: .08em; color: var(--muted); margin: 0; }
+@media (max-width: 600px) {
+  .pl__cols, .pl__list--two li { grid-template-columns: 1fr 74px 74px; gap: 8px; }
+  .pl__list li { font-size: 14px; }
+  .pl__cols { font-size: 8.5px; letter-spacing: .14em; }
+}
