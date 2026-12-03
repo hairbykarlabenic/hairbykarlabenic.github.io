@@ -1081,3 +1081,13 @@ body.lightbox-open .cursor { color: #fff; }
   .cf input, .cf select, .cf textarea { font-size: 16px; padding: 12px; }
   .cf--select select { padding-right: 34px; background-position: right 12px center; }
 }
+
+/* Logo u headeru: samo znak KB, bez teksta (izrezano iz istog PNG-a) */
+.header .logo { width: 86px; aspect-ratio: 234 / 164; overflow: hidden; }
+.header .logo img { position: absolute; width: 154.7%; max-width: none; left: -24.79%; top: -46.95%; inset: auto; left: -24.79%; top: -46.95%; }
+.header.is-solid .logo { width: 64px; }
+body.menu-open .header .logo { width: 56px; margin-left: 0; }
+@media (max-width: 760px) {
+  .header .logo { width: 66px; }
+  .header.is-solid .logo { width: 52px; }
+}
