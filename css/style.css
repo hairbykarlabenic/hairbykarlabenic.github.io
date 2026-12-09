@@ -1138,5 +1138,5 @@ body.menu-open .header .logo { width: 56px; margin-left: 0; }
   .svc__no { top: 33px; }
 }
 
-/* Traka sa 3 slike salona: bez parallaxa, slike miruju pri skrolanju */
-.strip .parallax { transform: none !important; height: 100%; margin-top: 0; }
+/* Bez parallaxa: sve slike miruju pri skrolanju */
+.parallax, .strip .parallax, .img-reveal > .parallax, .about__media .parallax, .bridal__media .parallax, .visit__media .parallax { transform: none !important; height: 100%; margin-top: 0; will-change: auto; }
