@@ -1144,3 +1144,5 @@ body.menu-open .header .logo { width: 56px; margin-left: 0; }
 .strip .parallax, .about__media .parallax, .bridal__media .parallax, .visit__media .parallax {
   position: absolute; left: 0; right: 0; top: -10%; bottom: -10%; height: auto; margin-top: 0;
 }
+/* Slika Karle (reel): bez klizanja pri skrolanju */
+.about__media .parallax { transform: none !important; top: 0; bottom: 0; }
