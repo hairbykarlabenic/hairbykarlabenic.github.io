@@ -142,7 +142,12 @@
       if (r.bottom < -100 || r.top > vh + 100) return;
       const speed = parseFloat(el.dataset.speed || 0.1);
       const center = r.top + r.height / 2 - vh / 2;
-      el.style.transform = `translate3d(0, ${center * -speed}px, 0)`;
+      let shift = center * -speed;
+      if (el.parentElement.classList.contains('img-reveal')) {
+        const lim = el.parentElement.offsetHeight * 0.1 - 2;   // ne izlazi izvan rezerve slike (nema praznih rubova)
+        shift = Math.max(-lim, Math.min(lim, shift));
+      }
+      el.style.transform = `translate3d(0, ${shift.toFixed(1)}px, 0)`;
     });
   };
 
