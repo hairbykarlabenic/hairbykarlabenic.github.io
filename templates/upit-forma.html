@@ -1,0 +1,51 @@
+  <form class="cform__form reveal" data-cform novalidate>
+    <div class="cform__grid">
+      <label class="cf"><span>Ime i prezime *</span><input name="ime" type="text" autocomplete="name" required></label>
+      <label class="cf"><span>Broj telefona *</span><input name="tel" type="tel" autocomplete="tel" required></label>
+      <label class="cf"><span>E-mail</span><input name="email" type="email" autocomplete="email"></label>
+      <label class="cf cf--select"><span>Vrsta upita *</span>
+        <select name="vrsta" required>
+          <option value="" selected disabled>Odaberite</option>
+          <optgroup label="Poseban dan">
+            <option data-event>Vjenčanje</option>
+            <option data-event>Mladenkina pratnja</option>
+            <option data-event>Probna frizura</option>
+            <option data-event>Svečana prilika</option>
+          </optgroup>
+          <optgroup label="Salon">
+            <option>Šišanje i styling</option>
+            <option>Bojanje</option>
+            <option>Njega kose</option>
+            <option>Pletenice</option>
+            <option>Poklon bon</option>
+            <option>Nešto drugo</option>
+          </optgroup>
+        </select></label>
+      <label class="cf cf--pair"><span data-date-label>Željeni datum</span><input name="datum" type="date"></label>
+      <label class="cf cf--pair cf--select"><span data-time-label>Željeno vrijeme</span>
+        <select name="vrijeme">
+          <option value="">Svejedno</option>
+          <option>Jutro (08:00 – 12:00)</option>
+          <option>Popodne (12:00 – 16:00)</option>
+          <option>Kasno popodne (16:00 – 21:00)</option>
+        </select></label>
+      <label class="cf cf--select cf--pair" data-event-only hidden><span>Gdje</span>
+        <select name="mjesto">
+          <option value="">Odaberite</option>
+          <option>U salonu</option>
+          <option>Na lokaciji</option>
+        </select></label>
+      <label class="cf cf--select cf--pair" data-event-only hidden><span>Broj osoba</span>
+        <select name="osobe">
+          <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10 ili više</option>
+        </select></label>
+      <label class="cf cf--full"><span>Poruka *</span><textarea name="poruka" rows="5" placeholder="Opišite što želite, duljinu kose, inspiraciju…" required></textarea></label>
+    </div>
+    <label class="cf-check"><input type="checkbox" name="gdpr" required><span>Prihvaćam da se moji podaci koriste za odgovor na ovaj upit, u skladu s <a href="pravila-privatnosti.html">Pravilima privatnosti</a>. *</span></label>
+    <p class="cform__error" data-cform-error hidden>Molimo ispunite označena polja.</p>
+    <div class="cform__actions">
+      <button type="submit" class="btn">Pošalji upit</button>
+      <button type="button" class="btn btn--line" data-wa>Pošalji na WhatsApp</button>
+    </div>
+    <p class="cform__small">Klikom na „Pošalji upit” otvara se vaša e-mail aplikacija s već ispunjenom porukom.</p>
+  </form>
