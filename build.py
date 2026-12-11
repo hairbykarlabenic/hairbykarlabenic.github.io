@@ -23,6 +23,7 @@ except ImportError:  # bez Pillowa build i dalje radi, samo bez obrade slika
     Image = None
 
 S = C("postavke")
+PUBLIC = bool(S.get("vidljivo_na_googleu"))  # dok je False, Google ne prikazuje web
 
 # ---------------------------------------------------------------- pomoćne
 def t(s):
@@ -162,7 +163,7 @@ def head(title, desc, path, image=None, noindex=False, extra_ld=None):
     ld = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in lds)
     gsc = S["analitika"].get("google_search_console", "").strip()
     gsc = f'\n<meta name="google-site-verification" content="{a(gsc)}">' if gsc else ""
-    robots = '\n<meta name="robots" content="noindex, follow">' if noindex else '\n<meta name="robots" content="index, follow, max-image-preview:large">'
+    robots = '\n<meta name="robots" content="noindex, follow">' if (noindex or not PUBLIC) else '\n<meta name="robots" content="index, follow, max-image-preview:large">'
     return f"""<!doctype html>
 <html lang="hr">
 <head>
@@ -825,13 +826,17 @@ def build():
     prio = {"index.html": "1.0", "usluge.html": "0.9", "cjenik.html": "0.9", "bridal.html": "0.9", "kontakt.html": "0.8"}
     urls = "\n".join(f"  <url><loc>{BASE}/{'' if f == 'index.html' else f}</loc><lastmod>{today}</lastmod><priority>{prio.get(f, '0.5' if 'pravila' in f or 'politika' in f else '0.7')}</priority></url>" for f in indexable)
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}\n</urlset>\n', encoding="utf-8")
-    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /cesta-pitanja.html\n\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
+    if PUBLIC:
+        (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /cesta-pitanja.html\n\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
+    else:
+        (OUT / "sitemap.xml").unlink()
+        (OUT / "robots.txt").write_text("User-agent: *\nAllow: /\n", encoding="utf-8")
     (OUT / "site.webmanifest").write_text(json.dumps({"name": S["naziv"], "short_name": "Karla Benić", "lang": "hr", "start_url": "/", "display": "browser",
         "background_color": "#ffffff", "theme_color": "#232323", "icons": [{"src": "img/icon-512.png", "sizes": "512x512", "type": "image/png"}, {"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}]}, ensure_ascii=False), encoding="utf-8")
     (OUT / ".nojekyll").write_text("")
     if (ROOT / "CNAME").exists():
         shutil.copy(ROOT / "CNAME", OUT / "CNAME")
-    print(f"Gotovo: {len(pages)} stranica u {OUT.name}/, sitemap: {len(indexable)} adresa")
+    print(f"Gotovo: {len(pages)} stranica u {OUT.name}/, " + (f"sitemap: {len(indexable)} adresa" if PUBLIC else "SKRIVENO od Googlea (noindex)"))
 
 if __name__ == "__main__":
     build()
