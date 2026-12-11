@@ -27,9 +27,11 @@
         <blockquote>${r.text}</blockquote>
         <footer><span>${r.name}</span><span>${r.note || 'Google'}</span></footer>
       </article>`;
-    const html = REVIEWS.map(card).join('');
+    const ready = $$('.review', track).length;
+    const html = ready ? track.innerHTML : REVIEWS.map(card).join('');
+    const count = ready || REVIEWS.length;
     track.innerHTML = html + html; // dupliciramo za beskonačnu petlju
-    $$('.review', track).slice(REVIEWS.length).forEach(el => el.setAttribute('aria-hidden', 'true'));
+    $$('.review', track).slice(count).forEach(el => el.setAttribute('aria-hidden', 'true'));
 
     // povlačenje mišem / prstom
     const rail = track.parentElement;
@@ -229,7 +231,9 @@
     const parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Zagreb', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false })
       .formatToParts(new Date()).reduce((o, p) => (o[p.type] = p.value, o), {});
     const mins = +parts.hour * 60 + +parts.minute;
-    const open = parts.weekday !== 'Sun' && mins >= 8 * 60 && mins < 21 * 60;
+    let hrs = null; try { hrs = JSON.parse(openEl.dataset.hours || 'null'); } catch (e) {}
+    const day = hrs ? hrs[parts.weekday] : null;
+    const open = hrs ? !!day && mins >= day[0] && mins < day[1] : parts.weekday !== 'Sun' && mins >= 8 * 60 && mins < 21 * 60;
     openEl.classList.toggle('is-closed', !open);
     openEl.querySelector('span').textContent = open ? 'Sada otvoreno' : 'Trenutno zatvoreno';
   }

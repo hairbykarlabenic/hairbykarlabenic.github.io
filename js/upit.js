@@ -2,7 +2,8 @@
 (function () {
   const f = document.querySelector('[data-cform]');
   if (!f) return;
-  const PHONE = '385919148737', MAIL = 'karla.benic@icloud.com';
+  const me = document.currentScript || {}, ds = me.dataset || {};
+  const PHONE = ds.wa || '385919148737', MAIL = ds.mail || 'karla.benic@icloud.com';
   const vrsta = f.elements.vrsta, datum = f.elements.datum;
   const t = new Date(); t.setDate(t.getDate() + 1);
   datum.min = t.toISOString().slice(0, 10);
