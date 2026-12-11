@@ -1,0 +1,333 @@
+media:
+  input: img
+  output: /img
+  categories: [image]
+  extensions: [jpg, jpeg, png, webp, heic, heif]
+  rename: safe
+  maxsize: 20MB
+
+components:
+  seo:
+    label: SEO (Google)
+    type: object
+    description: "Kako se stranica prikazuje na Googleu. Naslov do 60 znakova, opis 120 do 155 znakova. U opis stavite grad (Rijeka) i glavnu uslugu."
+    fields:
+      - { name: naslov, label: Naslov u Googleu, type: string, required: true, options: { maxlength: 70 } }
+      - { name: opis, label: Opis u Googleu, type: text, required: true, options: { maxlength: 170 } }
+  slika:
+    label: Slika
+    type: image
+    options: { path: img/uploads }
+  odlomci:
+    label: Odlomci teksta
+    type: text
+    list: true
+  album_red:
+    label: Red slika
+    type: object
+    list:
+      collapsible: { collapsed: true, summary: "Red {index}" }
+    fields:
+      - name: slike
+        label: Slike u redu (1 do 4)
+        type: object
+        list: { min: 1, max: 4 }
+        fields:
+          - { name: slika, label: Slika, type: image, required: true, options: { path: img/uploads } }
+          - { name: opis, label: Opis slike (za Google i slijepe osobe), type: string }
+
+content:
+  - name: postavke
+    label: Osnovni podaci salona
+    type: file
+    path: content/postavke.json
+    fields:
+      - { name: naziv, label: Naziv salona, type: string, required: true }
+      - { name: web_adresa, label: Adresa weba, type: string, description: "Promijenite kad spojimo domenu, npr. https://hairbykarlabenic.hr" }
+      - { name: telefon, label: Telefon, type: string, required: true }
+      - { name: whatsapp, label: WhatsApp broj, type: string }
+      - { name: email, label: E-mail, type: string, required: true }
+      - { name: instagram, label: Instagram korisničko ime (bez @), type: string }
+      - { name: tiktok, label: TikTok korisničko ime (bez @), type: string }
+      - { name: rezervacija_link, label: Link za online rezervaciju, type: string, description: "Ako je upisan, svi gumbi Rezerviraj vode na taj sustav za rezervacije." }
+      - name: adresa
+        label: Adresa
+        type: object
+        fields:
+          - { name: ulica, label: Ulica i broj, type: string }
+          - { name: ulica_kratko, label: Kratka ulica (za podnožje), type: string }
+          - { name: postanski_broj, label: Poštanski broj, type: string }
+          - { name: grad, label: Grad, type: string }
+          - { name: napomena, label: Napomena (parking), type: string }
+      - name: radno_vrijeme
+        label: Radno vrijeme
+        type: object
+        fields:
+          - name: pon_pet
+            label: Ponedjeljak do petak
+            type: object
+            fields: &dan
+              - { name: otvoreno, label: Otvoreno, type: boolean }
+              - { name: od, label: Od (npr. 08:00), type: string, pattern: { regex: "^$|^[0-2][0-9]:[0-5][0-9]$", message: "Upišite vrijeme kao 08:00" } }
+              - { name: do, label: Do (npr. 21:00), type: string, pattern: { regex: "^$|^[0-2][0-9]:[0-5][0-9]$", message: "Upišite vrijeme kao 21:00" } }
+          - { name: subota, label: Subota, type: object, fields: *dan }
+          - { name: nedjelja, label: Nedjelja, type: object, fields: *dan }
+      - name: google
+        label: Google recenzije
+        type: object
+        fields:
+          - { name: ocjena, label: Ocjena, type: number, options: { min: 1, max: 5 } }
+          - { name: broj_recenzija, label: Broj recenzija, type: number, options: { min: 0 } }
+      - name: tvrtka
+        label: Podaci o tvrtki
+        type: object
+        fields:
+          - { name: naziv, label: Naziv tvrtke, type: string }
+          - { name: adresa, label: Sjedište, type: string }
+          - { name: oib, label: OIB, type: string }
+          - { name: sud, label: Sud, type: string }
+          - { name: mbs, label: MBS, type: string }
+      - name: analitika
+        label: Analitika i Google
+        type: object
+        fields:
+          - { name: google_analytics_id, label: Google Analytics ID, type: string, description: "Oblik G-XXXXXXXXXX. Učitava se tek kad posjetitelj prihvati kolačiće." }
+          - { name: meta_pixel_id, label: Meta piksel ID, type: string }
+          - { name: google_search_console, label: Google Search Console kod, type: string, description: "Samo kod iz HTML oznake (content=\"...\")." }
+      - { name: seo_slika, label: Slika za dijeljenje (Facebook, WhatsApp), type: image, options: { path: img/uploads } }
+
+  - name: pocetna
+    label: Početna stranica
+    type: file
+    path: content/pocetna.json
+    fields:
+      - { name: seo, component: seo }
+      - name: hero
+        label: Velika slika na vrhu
+        type: object
+        fields:
+          - { name: naslov, label: Naslov, type: text }
+          - { name: podnaslov, label: Podnaslov, type: string }
+          - { name: slika, component: slika }
+          - { name: opis_slike, label: Opis slike, type: string }
+      - name: traka
+        label: Tri slike ispod naslova
+        type: object
+        list: { min: 3, max: 3 }
+        fields:
+          - { name: slika, component: slika }
+          - { name: opis, label: Opis slike, type: string }
+      - name: o_karli
+        label: Upoznajte Karlu
+        type: object
+        fields:
+          - { name: naslov, label: Naslov, type: string }
+          - { name: odlomci, component: odlomci }
+          - { name: video_link, label: Link na Instagram video, type: string }
+          - { name: slika, component: slika }
+          - { name: opis_slike, label: Opis slike, type: string }
+      - name: usluge
+        label: Kartice usluga
+        type: object
+        list: { min: 3, max: 3 }
+        fields:
+          - { name: naslov, label: Naslov, type: string }
+          - { name: opis, label: Kratki opis, type: string }
+          - { name: link, label: Vodi na stranicu, type: select, options: { values: [hair.html, bridal.html, pletenice.html, usluge.html, cjenik.html, o-salonu.html, proizvodi.html, poklon-bonovi.html, kontakt.html] } }
+          - { name: slika, component: slika }
+          - { name: opis_slike, label: Opis slike, type: string }
+      - name: bridal
+        label: Bridal blok
+        type: object
+        fields:
+          - { name: nadnaslov, label: Nadnaslov, type: string }
+          - { name: naslov, label: Naslov, type: string }
+          - { name: tekst, label: Tekst, type: text }
+          - { name: citat, label: Citat (kurziv), type: string }
+          - { name: slika, component: slika }
+          - { name: opis_slike, label: Opis slike, type: string }
+
+  - name: recenzije
+    label: Recenzije
+    type: file
+    path: content/recenzije.json
+    fields:
+      - name: recenzije
+        label: Recenzije (prepišite s Googlea)
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{fields.ime}" }
+        fields:
+          - { name: ime, label: Ime, type: string, required: true }
+          - { name: tekst, label: Tekst, type: text, required: true }
+          - { name: napomena, label: Napomena (npr. prevedeno s njemačkog), type: string }
+
+  - name: cjenik
+    label: Cjenik
+    type: file
+    path: content/cjenik.json
+    fields:
+      - { name: seo, component: seo }
+      - { name: naslovna_slika, label: Naslovna slika, type: image, options: { path: img/uploads } }
+      - { name: naslov, label: Naslov, type: string }
+      - { name: uvod, label: Uvod, type: text }
+      - name: grupe
+        label: Grupe usluga
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{fields.naslov}" }
+        fields:
+          - { name: naslov, label: Naslov grupe, type: string, required: true }
+          - { name: dvije_cijene, label: "Dvije cijene (kratka i duga kosa)", type: boolean }
+          - name: stavke
+            label: Usluge
+            type: object
+            list:
+              collapsible: { collapsed: true, summary: "{fields.naziv}  {fields.cijena}" }
+            fields:
+              - { name: naziv, label: Usluga, type: string, required: true }
+              - { name: cijena, label: "Cijena (kratka kosa), npr. 15,00", type: string, required: true }
+              - { name: cijena_duga, label: "Cijena za dugu kosu (samo ako grupa ima dvije cijene)", type: string }
+      - { name: napomena, label: Napomena na dnu, type: string }
+
+  - name: usluge
+    label: Usluge
+    type: file
+    path: content/usluge.json
+    fields:
+      - { name: seo, component: seo }
+      - { name: naslovna_slika, label: Naslovna slika, type: image, options: { path: img/uploads } }
+      - { name: nadnaslov, label: Nadnaslov, type: string }
+      - { name: naslov, label: Naslov, type: string }
+      - { name: uvod, label: Uvod, type: text }
+      - name: kategorije
+        label: Kategorije
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{fields.naziv}" }
+        fields:
+          - { name: naziv, label: Naziv, type: string, required: true }
+          - { name: opis, label: Opis, type: text }
+          - { name: stavke, label: Usluge u kategoriji, type: string, list: true }
+          - { name: link, label: Link (nije obavezno), type: string }
+          - { name: link_tekst, label: Tekst linka, type: string }
+
+  - name: bridal
+    label: Bridal album
+    type: file
+    path: content/bridal.json
+    fields:
+      - { name: seo, component: seo }
+      - { name: naslovna_slika, label: Naslovna slika, type: image, options: { path: img/uploads } }
+      - { name: naslovna_fotograf, label: Fotograf naslovne slike, type: string }
+      - name: album
+        label: Fotografije (redoslijed = redoslijed na webu)
+        description: "Uspravne slike slažu se u redove po 2, 3 ili 4, a vodoravne idu preko cijele širine."
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{index}. {fields.fotograf}" }
+        fields:
+          - { name: slika, label: Fotografija, type: image, required: true, options: { path: img/uploads } }
+          - { name: fotograf, label: Fotograf, type: string }
+      - name: poziv
+        label: Poziv na upit (dno stranice)
+        type: object
+        fields:
+          - { name: naslov, label: Naslov, type: string }
+          - { name: tekst, label: Tekst, type: text }
+
+  - name: salon
+    label: O salonu
+    type: file
+    path: content/salon.json
+    fields:
+      - { name: seo, component: seo }
+      - { name: naslovna_slika, label: Naslovna slika, type: image, options: { path: img/uploads } }
+      - { name: nadnaslov, label: Nadnaslov, type: string }
+      - { name: naslov, label: Naslov, type: string }
+      - { name: odlomci, component: odlomci }
+      - name: citat
+        label: Citat između slika
+        type: object
+        fields:
+          - { name: nadnaslov, label: Nadnaslov, type: string }
+          - { name: tekst, label: Tekst, type: text }
+          - { name: nakon_reda, label: Prikaži nakon reda broj, type: number, options: { min: 0 } }
+      - name: redovi
+        label: Redovi fotografija
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "Red {index}" }
+        fields:
+          - { name: slike, label: Slike u redu (1 do 4), type: image, options: { path: img/uploads, multiple: { max: 4 } } }
+
+  - name: proizvodi
+    label: Proizvodi
+    type: file
+    path: content/proizvodi.json
+    fields:
+      - { name: seo, component: seo }
+      - { name: naslovna_slika, label: Naslovna slika, type: image, options: { path: img/uploads } }
+      - { name: nadnaslov_slike, label: Tekst iznad naslova na slici, type: string }
+      - { name: nadnaslov, label: Nadnaslov, type: string }
+      - { name: naslov, label: Naslov, type: string }
+      - { name: odlomci, component: odlomci }
+      - { name: galerija_gore, label: Slike ispod teksta, component: album_red }
+      - name: fht
+        label: Friday Hair Talk
+        type: object
+        fields:
+          - { name: nadnaslov, label: Nadnaslov, type: string }
+          - { name: naslov, label: Naslov, type: string }
+          - { name: video_link, label: Link na najnoviji video, type: string }
+          - { name: slika, label: Naslovna slika videa, type: image, options: { path: img/uploads } }
+          - { name: opis_slike, label: Opis slike, type: string }
+          - { name: odlomci, component: odlomci }
+      - { name: galerija_dolje, label: Slike na dnu, component: album_red }
+
+  - name: poklon
+    label: Poklon bon
+    type: file
+    path: content/poklon-bon.json
+    fields:
+      - { name: seo, component: seo }
+      - { name: naslovna_slika, label: Naslovna slika, type: image, options: { path: img/uploads } }
+      - { name: nadnaslov, label: Nadnaslov, type: string }
+      - { name: naslov, label: Naslov, type: string }
+      - { name: odlomci, component: odlomci }
+      - { name: slika, component: slika }
+      - { name: opis_slike, label: Opis slike, type: string }
+
+  - name: kontakt
+    label: Kontakt
+    type: file
+    path: content/kontakt.json
+    fields:
+      - { name: seo, component: seo }
+      - { name: naslovna_slika, label: Naslovna slika, type: image, options: { path: img/uploads } }
+      - { name: slika, component: slika }
+      - { name: opis_slike, label: Opis slike, type: string }
+      - { name: naslov, label: Naslov, type: string }
+      - { name: uvod, label: Uvod, type: text }
+      - { name: upit_naslov, label: Naslov obrasca, type: string }
+      - { name: upit_uvod, label: Uvod obrasca, type: text }
+
+  - name: podstranice
+    label: Ostale stranice (u izradi)
+    type: file
+    path: content/podstranice.json
+    fields:
+      - name: stranice
+        label: Stranice
+        description: "Dok stranica nije objavljena, prikazuje se Stranica u izradi i Google je ne prikazuje."
+        type: object
+        list:
+          collapsible: { collapsed: true, summary: "{fields.naslov}" }
+        fields:
+          - { name: datoteka, label: Adresa (ne mijenjati), type: string, readonly: true }
+          - { name: naslov, label: Naslov, type: string }
+          - { name: naslovna_slika, label: Naslovna slika, type: image, options: { path: img/uploads } }
+          - { name: fotograf, label: Fotograf naslovne slike, type: string }
+          - { name: objavljeno, label: Objavljeno, type: boolean }
+          - { name: seo_opis, label: Opis u Googleu, type: text }
+          - { name: sadrzaj, label: Sadržaj stranice, type: rich-text, options: { format: html, media: false } }
