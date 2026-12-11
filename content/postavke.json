@@ -1,0 +1,51 @@
+{
+  "naziv": "Hair by Karla Benić",
+  "web_adresa": "https://hairbykarlabenic.github.io",
+  "telefon": "+385 91 9148 737",
+  "whatsapp": "+385 91 9148 737",
+  "email": "karla.benic@icloud.com",
+  "instagram": "hairbykarlabenic",
+  "tiktok": "hairbykarlabenic",
+  "rezervacija_link": "",
+  "adresa": {
+    "ulica": "ul. Miroslava Krleže 3",
+    "ulica_kratko": "ul. M. Krleže 3",
+    "postanski_broj": "51000",
+    "grad": "Rijeka",
+    "napomena": "Besplatan parking ispred salona"
+  },
+  "radno_vrijeme": {
+    "pon_pet": {
+      "otvoreno": true,
+      "od": "08:00",
+      "do": "21:00"
+    },
+    "subota": {
+      "otvoreno": true,
+      "od": "08:00",
+      "do": "21:00"
+    },
+    "nedjelja": {
+      "otvoreno": false,
+      "od": "",
+      "do": ""
+    }
+  },
+  "google": {
+    "ocjena": 5.0,
+    "broj_recenzija": 19
+  },
+  "tvrtka": {
+    "naziv": "VINTAGE d.o.o.",
+    "adresa": "Dražice Zamet 138A, 51000 Rijeka",
+    "oib": "36316496241",
+    "sud": "Trgovački sud u Rijeci",
+    "mbs": "040338864"
+  },
+  "analitika": {
+    "google_analytics_id": "",
+    "meta_pixel_id": "",
+    "google_search_console": ""
+  },
+  "seo_slika": "/img/hero.jpg"
+}

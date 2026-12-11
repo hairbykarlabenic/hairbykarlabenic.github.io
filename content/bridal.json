@@ -1,0 +1,178 @@
+{
+  "seo": {
+    "naslov": "Bridal · Vjenčane frizure Rijeka · Hair by Karla Benić",
+    "opis": "Vjenčane frizure za mladenke i pratnju u Rijeci, u salonu ili na lokaciji. Pogledajte bridal album i pošaljite upit za svoj datum."
+  },
+  "naslovna_slika": "/img/bridal.jpg",
+  "naslovna_fotograf": "Katja Grobelnik",
+  "album": [
+    {
+      "slika": "/img/bridal/img-3301.jpg",
+      "fotograf": "Katja Grobelnik"
+    },
+    {
+      "slika": "/img/bridal/zenwedding.jpg",
+      "fotograf": "Zen Wedding"
+    },
+    {
+      "slika": "/img/bridal/katjagrobelnik.jpg",
+      "fotograf": "Katja Grobelnik"
+    },
+    {
+      "slika": "/img/bridal/impalaweddings.jpg",
+      "fotograf": "Impala Weddings"
+    },
+    {
+      "slika": "/img/bridal/katjagrobelnik10.jpg",
+      "fotograf": "Katja Grobelnik"
+    },
+    {
+      "slika": "/img/bridal/zenwedding2.jpg",
+      "fotograf": "Zen Wedding"
+    },
+    {
+      "slika": "/img/bridal/katjagrobelnik11.jpg",
+      "fotograf": "Katja Grobelnik"
+    },
+    {
+      "slika": "/img/bridal/katjagrobelnik14.jpg",
+      "fotograf": "Katja Grobelnik"
+    },
+    {
+      "slika": "/img/bridal/impalaweddings2.jpg",
+      "fotograf": "Impala Weddings"
+    },
+    {
+      "slika": "/img/bridal/katjagrobelnik12.jpg",
+      "fotograf": "Katja Grobelnik"
+    },
+    {
+      "slika": "/img/bridal/ivonabezmalinovic.jpg",
+      "fotograf": "Ivona Bezmalinović"
+    },
+    {
+      "slika": "/img/bridal/katjagrobelnik13.jpg",
+      "fotograf": "Katja Grobelnik"
+    },
+    {
+      "slika": "/img/bridal/zenwedding3.jpg",
+      "fotograf": "Zen Wedding"
+    },
+    {
+      "slika": "/img/bridal/impalaweddings3.jpg",
+      "fotograf": "Impala Weddings"
+    },
+    {
+      "slika": "/img/bridal/katjagrobelnik2.jpg",
+      "fotograf": "Katja Grobelnik"
+    },
+    {
+      "slika": "/img/bridal/ivonabezmalinovic2.jpg",
+      "fotograf": "Ivona Bezmalinović"
+    },
+    {
+      "slika": "/img/bridal/katjagrobelnik3.jpg",
+      "fotograf": "Katja Grobelnik"
+    },
+    {
+      "slika": "/img/bridal/phloxweddings.jpg",
+      "fotograf": "Phlox Weddings"
+    },
+    {
+      "slika": "/img/bridal/katjagrobelnik4.jpg",
+      "fotograf": "Katja Grobelnik"
+    },
+    {
+      "slika": "/img/bridal/zenwedding4.jpg",
+      "fotograf": "Zen Wedding"
+    },
+    {
+      "slika": "/img/bridal/katjagrobelnik5.jpg",
+      "fotograf": "Katja Grobelnik"
+    },
+    {
+      "slika": "/img/bridal/dariojakov-weddings.jpg",
+      "fotograf": "Dario Jakov Weddings"
+    },
+    {
+      "slika": "/img/bridal/katjagrobelnik6.jpg",
+      "fotograf": "Katja Grobelnik"
+    },
+    {
+      "slika": "/img/bridal/impalaweddings4.jpg",
+      "fotograf": "Impala Weddings"
+    },
+    {
+      "slika": "/img/bridal/katjagrobelnik7.jpg",
+      "fotograf": "Katja Grobelnik"
+    },
+    {
+      "slika": "/img/bridal/ivonabezmalinovic3.jpg",
+      "fotograf": "Ivona Bezmalinović"
+    },
+    {
+      "slika": "/img/bridal/katjagrobelnik8.jpg",
+      "fotograf": "Katja Grobelnik"
+    },
+    {
+      "slika": "/img/bridal/karlogavric.jpg",
+      "fotograf": "Karlo Gavrić"
+    },
+    {
+      "slika": "/img/bridal/phloxweddings2.jpg",
+      "fotograf": "Phlox Weddings"
+    },
+    {
+      "slika": "/img/bridal/zenwedding5.jpg",
+      "fotograf": "Zen Wedding"
+    },
+    {
+      "slika": "/img/bridal/daniel-storyteller.jpg",
+      "fotograf": "Daniel Storyteller"
+    },
+    {
+      "slika": "/img/bridal/dariojakov-weddings2.jpg",
+      "fotograf": "Dario Jakov Weddings"
+    },
+    {
+      "slika": "/img/bridal/katjagrobelnik9.jpg",
+      "fotograf": "Katja Grobelnik"
+    },
+    {
+      "slika": "/img/bridal/impalaweddings5.jpg",
+      "fotograf": "Impala Weddings"
+    },
+    {
+      "slika": "/img/bridal/ivonabezmalinovic4.jpg",
+      "fotograf": "Ivona Bezmalinović"
+    },
+    {
+      "slika": "/img/bridal/karlogavric2.jpg",
+      "fotograf": "Karlo Gavrić"
+    },
+    {
+      "slika": "/img/bridal/marinapavlic.jpg",
+      "fotograf": "Marina Pavlić"
+    },
+    {
+      "slika": "/img/bridal/phloxweddings3.jpg",
+      "fotograf": "Phlox Weddings"
+    },
+    {
+      "slika": "/img/bridal/studiokontus.jpg",
+      "fotograf": "Studio Kontuš"
+    },
+    {
+      "slika": "/img/bridal/tomicaresetina.jpg",
+      "fotograf": "Tomica Rešetina"
+    },
+    {
+      "slika": "/img/bridal/zenwedding6.jpg",
+      "fotograf": "Zen Wedding"
+    }
+  ],
+  "poziv": {
+    "naslov": "Isplanirajmo vašu frizuru",
+    "tekst": "Odaberite datum, vrijeme i mjesto, a mi ćemo od toga složiti poruku za Karlu."
+  }
+}

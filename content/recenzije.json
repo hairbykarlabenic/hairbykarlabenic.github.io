@@ -1,0 +1,54 @@
+{
+  "recenzije": [
+    {
+      "ime": "Ivana Simanović",
+      "tekst": "Salon je predivno uređen, sve je jako čisto, uredno i ugodno… Karla mi je napravila frizuru još ljepšu nego što sam je sama zamislila! Definitivno sam pronašla svoju frizerku.",
+      "napomena": ""
+    },
+    {
+      "ime": "Katia Bobinac",
+      "tekst": "Karla najbolje šiša moju kovrčavu kosu! Uz to, divna je osoba i baš je lijepo uredila svoj novi prostor.",
+      "napomena": ""
+    },
+    {
+      "ime": "Valentina Fuček",
+      "tekst": "Iz crne kose došla sam do prekrasne sive boje, upravo one koju sam željela. Salon je prepun pozitivne energije, topline i dobrog osjećaja.",
+      "napomena": ""
+    },
+    {
+      "ime": "Maja Tokić Travica",
+      "tekst": "Već 20 godina od Karle odlazim zadovoljna i sretna. Smirena, nasmijana i pozitivna… Jednostavno najbolja.",
+      "napomena": ""
+    },
+    {
+      "ime": "Jelena Vrban",
+      "tekst": "Jako lijepo uređen salon i ugodna atmosfera. CocoChoco tretmanom sam se preporodila; pletenice rađene tako strpljivo i precizno. Svaka preporuka!",
+      "napomena": ""
+    },
+    {
+      "ime": "Tamara Kuzmić",
+      "tekst": "Došla sam s kosom koja je bila u jako lošem stanju… Rezultat je nadmašio sva moja očekivanja, kosa mi izgleda predivno, zdravo i njegovanije nego ikad.",
+      "napomena": ""
+    },
+    {
+      "ime": "Mia Kostelac",
+      "tekst": "Uvijek stručna i draga Karla u novom elegantnom prostoru! Za moju kovrčavu kosu nema druge adrese.",
+      "napomena": ""
+    },
+    {
+      "ime": "Sanja Brdarić",
+      "tekst": "Uz željenu frizuru od Karle odlazim ispunjena mirom i toplinom.",
+      "napomena": ""
+    },
+    {
+      "ime": "Andreas Keilholz",
+      "tekst": "Na godišnjem sam odmoru i hitno mi je trebalo šišanje. Brzo sam dobio termin, a usluga je bila profesionalna i ljubazna. Rado se vraćam!",
+      "napomena": "prevedeno s njemačkog"
+    },
+    {
+      "ime": "Ema Šajatović",
+      "tekst": "Preporuka za kovrčavice :)",
+      "napomena": ""
+    }
+  ]
+}

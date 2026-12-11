@@ -1,0 +1,87 @@
+{
+  "seo": {
+    "naslov": "Usluge · Šišanje, bojanje, pletenice i vjenčane frizure u Rijeci",
+    "opis": "Šišanje, styling, njega i tretmani kose, bojanje i pramenovi, box i boho pletenice te bridal frizure. Frizerski salon Hair by Karla Benić, Rijeka."
+  },
+  "naslovna_slika": "/img/salon/s22-hd.webp",
+  "nadnaslov": "Što radimo",
+  "naslov": "Sve za vašu kosu",
+  "uvod": "Od šišanja i bojanja do njege, pletenica i frizura za vjenčanje. Svaki termin počinje kratkim razgovorom o tome što želite, kako biste iz salona izašli s kosom koja vam stvarno odgovara.",
+  "kategorije": [
+    {
+      "naziv": "Šišanje",
+      "opis": "Šišanje prilagođeno obliku lica, teksturi kose i načinu na koji je nosite svaki dan.",
+      "stavke": [
+        "Junior šišanje",
+        "Senior šišanje",
+        "Master šišanje",
+        "Muško šišanje"
+      ],
+      "link": "",
+      "link_tekst": ""
+    },
+    {
+      "naziv": "Styling i frizure",
+      "opis": "Od svakodnevnog feniranja do frizure za posebnu priliku.",
+      "stavke": [
+        "Fen frizura",
+        "Sušenje na četku",
+        "Svečana frizura",
+        "Stilistička izrada"
+      ],
+      "link": "",
+      "link_tekst": ""
+    },
+    {
+      "naziv": "Njega i tretmani",
+      "opis": "Tretmani koji kosi vraćaju snagu, sjaj i mekoću.",
+      "stavke": [
+        "Pranje kose šamponom",
+        "Maska / regenerator",
+        "Tretman rekonstrukcije kose",
+        "Tretman discipliniranja kose",
+        "Detox kose i vlasišta",
+        "Masaža 10 minuta",
+        "Ampula"
+      ],
+      "link": "",
+      "link_tekst": ""
+    },
+    {
+      "naziv": "Tehničke usluge",
+      "opis": "Bojanje, posvjetljivanje i kovrčanje uz profesionalne L'Oréal Professionnel proizvode.",
+      "stavke": [
+        "Izbjeljivanje s dekolorantom",
+        "Moderno bojanje",
+        "Prirodno bojanje",
+        "Polutrajno kovrčanje",
+        "Pramen izrada"
+      ],
+      "link": "",
+      "link_tekst": ""
+    },
+    {
+      "naziv": "Stilistička izrada pletenica",
+      "opis": "Od riblje kosti do boho i afro pletenica s ekstenzijom.",
+      "stavke": [
+        "Box pletenice s ekstenzijom",
+        "Afro rep",
+        "Boho pletenice",
+        "Afro pletenice",
+        "Pletenica iz repa",
+        "Riblja kost",
+        "Skidanje pletenica afro",
+        "Skidanje boha"
+      ],
+      "link": "pletenice.html",
+      "link_tekst": "Više o pletenicama"
+    },
+    {
+      "naziv": "Bridal",
+      "opis": "Frizure za mladenke i pratnju, u salonu ili na lokaciji.",
+      "stavke": [],
+      "link": "bridal.html",
+      "link_tekst": "Bridal album"
+    }
+  ]
+}

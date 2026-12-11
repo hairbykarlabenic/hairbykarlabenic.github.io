@@ -1,0 +1,58 @@
+{
+  "stranice": [
+    {
+      "datoteka": "hair.html",
+      "naslov": "Hair",
+      "naslovna_slika": "/img/galerija-hair.jpg",
+      "fotograf": "",
+      "objavljeno": false,
+      "seo_opis": "Šišanje, bojanje i njega kose u Rijeci.",
+      "sadrzaj": ""
+    },
+    {
+      "datoteka": "pletenice.html",
+      "naslov": "Pletenice",
+      "naslovna_slika": "/img/usluga-pletenice.jpg",
+      "fotograf": "",
+      "objavljeno": false,
+      "seo_opis": "Box, boho i afro pletenice u Rijeci.",
+      "sadrzaj": ""
+    },
+    {
+      "datoteka": "edukacije.html",
+      "naslov": "Edukacije",
+      "naslovna_slika": "/img/karla.jpg",
+      "fotograf": "",
+      "objavljeno": false,
+      "seo_opis": "",
+      "sadrzaj": ""
+    },
+    {
+      "datoteka": "galerija.html",
+      "naslov": "Galerija",
+      "naslovna_slika": "/img/galerija-bridal.jpg",
+      "fotograf": "Ivona Bezmalinović",
+      "objavljeno": false,
+      "seo_opis": "",
+      "sadrzaj": ""
+    },
+    {
+      "datoteka": "rezervacija.html",
+      "naslov": "Rezervacija",
+      "naslovna_slika": "/img/salon-pranje.jpg",
+      "fotograf": "",
+      "objavljeno": false,
+      "seo_opis": "",
+      "sadrzaj": ""
+    },
+    {
+      "datoteka": "uvjeti-rezervacije.html",
+      "naslov": "Uvjeti rezervacije",
+      "naslovna_slika": "/img/salon-pranje.jpg",
+      "fotograf": "",
+      "objavljeno": false,
+      "seo_opis": "",
+      "sadrzaj": ""
+    }
+  ]
+}

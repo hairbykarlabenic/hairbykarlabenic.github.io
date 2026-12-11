@@ -1,0 +1,68 @@
+{
+  "seo": {
+    "naslov": "Hair by Karla Benić · Frizerski salon Rijeka",
+    "opis": "Frizerski salon u Rijeci, ul. Miroslava Krleže 3. Šišanje, bojanje, njega kose uz L'Oréal Professionnel, pletenice i vjenčane frizure. Rezervirajte termin."
+  },
+  "hero": {
+    "naslov": "Mjesto gdje je svaki termin\niskustvo za sebe",
+    "podnaslov": "Frizerski salon · Rijeka",
+    "slika": "/img/hero.jpg",
+    "opis_slike": "Karla češlja dugu tamnu kosu klijentice u salonu"
+  },
+  "traka": [
+    {
+      "slika": "/img/salon-proizvodi.jpg",
+      "opis": "Police s profesionalnim proizvodima za kosu"
+    },
+    {
+      "slika": "/img/salon-kutak.jpg",
+      "opis": "Kutak za čekanje s maslinastim foteljama"
+    },
+    {
+      "slika": "/img/salon-pranje.jpg",
+      "opis": "Pranje kose uz profesionalne proizvode"
+    }
+  ],
+  "o_karli": {
+    "naslov": "Upoznajte Karlu",
+    "odlomci": [
+      "Karla Benić vlasnica je salona Hair by Karla Benić u Rijeci. Za nju je kosa više od frizure, to je osjećaj s kojim klijentica izlazi iz salona. Radi polako i pažljivo s posebnom pažnjom prema detaljima jer upravo oni čine razliku.",
+      "U salonu u ulici Miroslava Krleže Karla kreira frizure koje prate stil svake klijentice i naglašavaju prirodnu ljepotu kose. Vjeruje da je zdrava kosa temelj svake lijepe frizure.",
+      "Iza nje su godine iskustva i edukacija. Svaka klijentica kod Karle dobiva vrijeme, savjet i frizuru koju će lako održavati i kod kuće."
+    ],
+    "video_link": "https://www.instagram.com/reel/DfX1iRZp8wa/",
+    "slika": "/img/karla-reel-hd.webp",
+    "opis_slike": "Karla Benić za stolom u salonu"
+  },
+  "usluge": [
+    {
+      "naslov": "HAIR",
+      "opis": "Šišanje, bojanje i njega kose",
+      "link": "hair.html",
+      "slika": "/img/usluga-hair.jpg",
+      "opis_slike": "Plava valovita kosa nakon tretmana"
+    },
+    {
+      "naslov": "BRIDAL",
+      "opis": "Frizure za mladenke i goste",
+      "link": "bridal.html",
+      "slika": "/img/usluga-bridal.jpg",
+      "opis_slike": "Mladenka s valovitom kosom u vrtu uz more"
+    },
+    {
+      "naslov": "PLETENICE",
+      "opis": "Pletenice za svaku priliku",
+      "link": "pletenice.html",
+      "slika": "/img/usluga-pletenice.jpg",
+      "opis_slike": "Duge plave kovrčave pletenice"
+    }
+  ],
+  "bridal": {
+    "nadnaslov": "Za vaš dan",
+    "naslov": "Bridal",
+    "tekst": "Poseban dan zaslužuje posebnu frizuru koja će ga dodatno upotpuniti i ostaviti dojam koji se zauvijek pamti.",
+    "citat": "Naš rad kao dio vašeg zauvijek.",
+    "slika": "/img/bridal.jpg",
+    "opis_slike": "Mladenka u pokretu s buketom bijelog cvijeća"
+  }
+}

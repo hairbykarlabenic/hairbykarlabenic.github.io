@@ -1,0 +1,77 @@
+{
+  "seo": {
+    "naslov": "O salonu · Hair by Karla Benić, Rijeka",
+    "opis": "Upoznajte salon Hair by Karla Benić u ulici Miroslava Krleže 3 u Rijeci. Prostor uređen do detalja, kava i nešto slatko uz svaki termin."
+  },
+  "naslovna_slika": "/img/salon/hero-3.webp",
+  "nadnaslov": "Prostor",
+  "naslov": "Svaki detalj s namjerom",
+  "odlomci": [
+    "Karla je svaki kutak salona uredila jednako pažljivo kao što pristupa svakoj frizuri. Materijali, boje, svjetlo i miris birani su kako biste se od trenutka kada uđete osjećali opušteno i dobrodošlo.",
+    "Jer dojam koji ponesete iz salona jednako je važan kao i frizura s kojom izlazite. Ovdje je vrijeme samo vaše."
+  ],
+  "citat": {
+    "nadnaslov": "Mali znakovi pažnje",
+    "tekst": "Uz kavu po vašem izboru uvijek vas čeka i nešto slatko, poput čokoladice, keksića ili bombona. Karla vodi računa da u salonu nikad ništa ne nedostaje, kako biste se od prvog trenutka osjećali kao kod kuće.",
+    "nakon_reda": 2
+  },
+  "redovi": [
+    {
+      "slike": [
+        "/img/salon/s01-hd.webp",
+        "/img/salon/s02-hd.webp"
+      ]
+    },
+    {
+      "slike": [
+        "/img/salon/s03.webp",
+        "/img/salon/s11.webp",
+        "/img/salon/s12.webp"
+      ]
+    },
+    {
+      "slike": [
+        "/img/salon/s06-hd.webp"
+      ]
+    },
+    {
+      "slike": [
+        "/img/salon/s21-hd.webp",
+        "/img/salon/s22-hd.webp"
+      ]
+    },
+    {
+      "slike": [
+        "/img/salon/s07.webp",
+        "/img/salon/s08.webp",
+        "/img/salon/s09.webp",
+        "/img/salon/s10.webp"
+      ]
+    },
+    {
+      "slike": [
+        "/img/salon/s17.webp",
+        "/img/salon/s14.webp",
+        "/img/salon/s18.webp"
+      ]
+    },
+    {
+      "slike": [
+        "/img/salon/s13-hd.webp",
+        "/img/salon/s15-hd.webp"
+      ]
+    },
+    {
+      "slike": [
+        "/img/salon/s04-hd.webp",
+        "/img/salon/s05-hd.webp"
+      ]
+    },
+    {
+      "slike": [
+        "/img/salon/s16-hd.webp",
+        "/img/salon/s20-hd.webp"
+      ]
+    }
+  ]
+}

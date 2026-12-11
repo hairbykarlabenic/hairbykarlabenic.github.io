@@ -1,0 +1,200 @@
+{
+  "seo": {
+    "naslov": "Cjenik · Hair by Karla Benić, frizerski salon Rijeka",
+    "opis": "Cjenik frizerskog salona Hair by Karla Benić u Rijeci: šišanje, fen frizura, svečane frizure, njega i tretmani kose te box, boho i afro pletenice."
+  },
+  "naslovna_slika": "/img/salon/s13-hd.webp",
+  "naslov": "Usluge i cijene",
+  "uvod": "Cijene su izražene u eurima.",
+  "grupe": [
+    {
+      "naslov": "Njega i tretmani",
+      "dvije_cijene": true,
+      "stavke": [
+        {
+          "naziv": "Pranje kose šamponom",
+          "cijena": "3,00",
+          "cijena_duga": "5,50"
+        },
+        {
+          "naziv": "Maska / regenerator",
+          "cijena": "3,00",
+          "cijena_duga": "5,50"
+        },
+        {
+          "naziv": "Tretman rekonstrukcije kose",
+          "cijena": "22,00",
+          "cijena_duga": "24,00"
+        },
+        {
+          "naziv": "Tretman discipliniranja kose",
+          "cijena": "22,00",
+          "cijena_duga": "24,00"
+        },
+        {
+          "naziv": "Detox kose i vlasišta",
+          "cijena": "18,00",
+          "cijena_duga": "20,00"
+        },
+        {
+          "naziv": "Masaža, 10 minuta",
+          "cijena": "5,00",
+          "cijena_duga": "5,00"
+        },
+        {
+          "naziv": "Ampula",
+          "cijena": "13,00",
+          "cijena_duga": "13,00"
+        }
+      ]
+    },
+    {
+      "naslov": "Stilističke usluge",
+      "dvije_cijene": true,
+      "stavke": [
+        {
+          "naziv": "Fen frizura",
+          "cijena": "14,00",
+          "cijena_duga": "16,00"
+        },
+        {
+          "naziv": "Sušenje na četku",
+          "cijena": "8,00",
+          "cijena_duga": "10,00"
+        },
+        {
+          "naziv": "Svečana frizura",
+          "cijena": "70,00",
+          "cijena_duga": "80,00"
+        },
+        {
+          "naziv": "Stilistička izrada",
+          "cijena": "0,60 €/min",
+          "cijena_duga": "0,60 €/min"
+        },
+        {
+          "naziv": "Junior šišanje",
+          "cijena": "13,00",
+          "cijena_duga": "13,00"
+        },
+        {
+          "naziv": "Senior šišanje",
+          "cijena": "15,00",
+          "cijena_duga": "15,00"
+        },
+        {
+          "naziv": "Master šišanje",
+          "cijena": "17,00",
+          "cijena_duga": "17,00"
+        },
+        {
+          "naziv": "Muško šišanje",
+          "cijena": "16,00",
+          "cijena_duga": "16,00"
+        }
+      ]
+    },
+    {
+      "naslov": "Stilistička izrada pletenica",
+      "dvije_cijene": false,
+      "stavke": [
+        {
+          "naziv": "1 box pletenica s ekstenzijom",
+          "cijena": "35,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "2 box pletenice s ekstenzijom",
+          "cijena": "45,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "4 box pletenice s ekstenzijom",
+          "cijena": "60,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "6 box pletenica s ekstenzijom",
+          "cijena": "75,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "8 box pletenica s ekstenzijom",
+          "cijena": "85,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "10 box pletenica s ekstenzijom",
+          "cijena": "100,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "2 box pletenice s ekstenzijom, djeca do 7 godina",
+          "cijena": "35,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "Afro rep 1",
+          "cijena": "80,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "Afro rep 2",
+          "cijena": "140,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "Afro rep 3",
+          "cijena": "200,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "Boho pletenice",
+          "cijena": "350,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "Afro pletenice",
+          "cijena": "350,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "Pletenica iz repa",
+          "cijena": "35,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "Riblja kost, mala",
+          "cijena": "6,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "Riblja kost, pola",
+          "cijena": "5,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "Riblja kost, srednja",
+          "cijena": "8,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "Riblja kost, velika",
+          "cijena": "15,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "Skidanje afro pletenica",
+          "cijena": "150,00",
+          "cijena_duga": ""
+        },
+        {
+          "naziv": "Skidanje boho pletenica",
+          "cijena": "100,00",
+          "cijena_duga": ""
+        }
+      ]
+    }
+  ],
+  "napomena": "Cjenik vrijedi od 1. 4. 2026. · VINTAGE d.o.o., Dražice Zamet 138A, Rijeka"
+}

@@ -1,0 +1,73 @@
+{
+  "seo": {
+    "naslov": "Proizvodi · L'Oréal Professionnel salon Rijeka · Hair by Karla Benić",
+    "opis": "U salonu radimo s L'Oréal Professionnel Paris proizvodima: Majirel, iNOA, Dia i Serie Expert njega. Preporuka njege za vašu kosu na kraju svakog termina."
+  },
+  "naslovna_slika": "/img/proizvodi/hero.webp",
+  "nadnaslov_slike": "L'Oréal Professionnel",
+  "nadnaslov": "L'Oréal Professionnel Paris",
+  "naslov": "Njega koja traje i kod kuće",
+  "odlomci": [
+    "U salonu radimo s profesionalnim proizvodima L'Oréal Professionnel Paris. Za bojanje koristimo Majirel, iNOA i Dia, a za njegu linije Serie Expert poput Absolut Repair, Vitamino Color, Pro Longer, Curl Expression, Blondifier i Scalp Advanced. Svaka je namijenjena drugačijoj kosi, od obojene i oštećene do plave, kovrčave ili kose kojoj treba više duljine i snage.",
+    "Na kraju termina dobijete preporuku njege baš za vašu kosu, kako bi rezultat iz salona trajao što dulje."
+  ],
+  "galerija_gore": [
+    {
+      "slike": [
+        {
+          "slika": "/img/proizvodi/p1.webp",
+          "opis": "Police s L'Oréal Professionnel šamponima i maskama"
+        },
+        {
+          "slika": "/img/proizvodi/p2.webp",
+          "opis": "Proizvodi za njegu kose uz perilice u salonu"
+        }
+      ]
+    },
+    {
+      "slike": [
+        {
+          "slika": "/img/proizvodi/p3.webp",
+          "opis": "Kolica s proizvodima za pranje kose"
+        },
+        {
+          "slika": "/img/proizvodi/p4.webp",
+          "opis": "Katalozi boja Majirel, iNOA i Dia"
+        },
+        {
+          "slika": "/img/proizvodi/p5.webp",
+          "opis": "Mirisi na drvenom stoliću u salonu"
+        }
+      ]
+    }
+  ],
+  "fht": {
+    "nadnaslov": "Svaki petak",
+    "naslov": "Friday Hair Talk",
+    "video_link": "https://www.instagram.com/reel/DfrKUTEJJAA/",
+    "slika": "/img/proizvodi/fht-cover-2.webp",
+    "opis_slike": "Friday Hair Talk: Metal Detox",
+    "odlomci": [
+      "Svakog petka na Instagramu predstavljamo jednu L'Oréal Professionnel liniju. Objašnjavamo za koju je kosu namijenjena, što radi i kako je koristiti kod kuće, kako biste lakše odabrali pravu njegu za sebe.",
+      "Imate pitanje o nekoj liniji ili niste sigurni što odgovara vašoj kosi? Pitajte nas u poruci ili pri sljedećem dolasku u salon."
+    ]
+  },
+  "galerija_dolje": [
+    {
+      "slike": [
+        {
+          "slika": "/img/proizvodi/p7.webp",
+          "opis": "Kožna fotelja za pranje kose i kolica s proizvodima"
+        },
+        {
+          "slika": "/img/proizvodi/p6.webp",
+          "opis": "L'Oréal Professionnel proizvodi na drvenoj polici"
+        },
+        {
+          "slika": "/img/proizvodi/fht.webp",
+          "opis": "Perilice za kosu i kolica s L'Oréal proizvodima"
+        }
+      ]
+    }
+  ]
+}
