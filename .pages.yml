@@ -44,6 +44,7 @@ content:
     fields:
       - { name: naziv, label: Naziv salona, type: string, required: true }
       - { name: web_adresa, label: Adresa weba, type: string, description: "Promijenite kad spojimo domenu, npr. https://hairbykarlabenic.hr" }
+      - { name: vidljivo_na_googleu, label: Web vidljiv na Googleu, type: boolean, description: "Uključite tek kad spojimo domenu. Dok je isključeno, Google ne prikazuje web u pretrazi." }
       - { name: telefon, label: Telefon, type: string, required: true }
       - { name: whatsapp, label: WhatsApp broj, type: string }
       - { name: email, label: E-mail, type: string, required: true }
