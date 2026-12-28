@@ -3,7 +3,7 @@
     "naslov": "Usluge · Šišanje, bojanje, pletenice i vjenčane frizure u Rijeci",
     "opis": "Šišanje, styling, njega i tretmani kose, bojanje i pramenovi, box i boho pletenice te bridal frizure. Frizerski salon Hair by Karla Benić, Rijeka."
   },
-  "naslovna_slika": "/img/salon/s22-hd.webp",
+  "naslovna_slika": "/img/uploads/img-7064.heic",
   "nadnaslov": "Što radimo",
   "naslov": "Sve za vašu kosu",
   "uvod": "Od šišanja i bojanja do njege, pletenica i frizura za vjenčanje. Svaki termin počinje kratkim razgovorom o tome što želite, kako biste iz salona izašli s kosom koja vam stvarno odgovara.",
@@ -16,9 +16,7 @@
         "Senior šišanje",
         "Master šišanje",
         "Muško šišanje"
-      ],
-      "link": "",
-      "link_tekst": ""
+      ]
     },
     {
       "naziv": "Styling i frizure",
@@ -28,9 +26,7 @@
         "Sušenje na četku",
         "Svečana frizura",
         "Stilistička izrada"
-      ],
-      "link": "",
-      "link_tekst": ""
+      ]
     },
     {
       "naziv": "Njega i tretmani",
@@ -43,9 +39,7 @@
         "Detox kose i vlasišta",
         "Masaža 10 minuta",
         "Ampula"
-      ],
-      "link": "",
-      "link_tekst": ""
+      ]
     },
     {
       "naziv": "Tehničke usluge",
@@ -56,9 +50,7 @@
         "Prirodno bojanje",
         "Polutrajno kovrčanje",
         "Pramen izrada"
-      ],
-      "link": "",
-      "link_tekst": ""
+      ]
     },
     {
       "naziv": "Stilistička izrada pletenica",
@@ -79,7 +71,6 @@
     {
       "naziv": "Bridal",
       "opis": "Frizure za mladenke i pratnju, u salonu ili na lokaciji.",
-      "stavke": [],
       "link": "bridal.html",
       "link_tekst": "Bridal album"
     }
