@@ -46,8 +46,8 @@
       "naslov": "BRIDAL",
       "opis": "Frizure za mladenke i goste",
       "link": "bridal.html",
-      "slika": "/img/usluga-bridal.jpg",
-      "opis_slike": "Mladenka s valovitom kosom u vrtu uz more"
+      "slika": "/img/bridal/karlogavric.jpg",
+      "opis_slike": "Mladenka s niskom punđom ukrašenom biserima u prvom plesu"
     },
     {
       "naslov": "PLETENICE",
@@ -62,7 +62,7 @@
     "naslov": "Bridal",
     "tekst": "Poseban dan zaslužuje posebnu frizuru koja će ga dodatno upotpuniti i ostaviti dojam koji se zauvijek pamti.",
     "citat": "Naš rad kao dio vašeg zauvijek.",
-    "slika": "/img/bridal/karlogavric.jpg",
-    "opis_slike": "Mladenka s niskom punđom ukrašenom biserima u prvom plesu"
+    "slika": "/img/bridal.jpg",
+    "opis_slike": "Mladenka u pokretu s buketom bijelog cvijeća"
   }
 }
