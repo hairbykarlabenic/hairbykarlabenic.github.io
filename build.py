@@ -46,7 +46,7 @@ TT = f"https://www.tiktok.com/@{S['tiktok']}"
 AD = S["adresa"]
 ADDR = f"{AD['ulica']}, {AD['postanski_broj']} {AD['grad']}"
 BASE = S["web_adresa"].rstrip("/")
-BOOK = S.get("rezervacija_link") or "rezervacija.html"
+BOOK = S.get("rezervacija_link") or "kontakt.html"
 BOOK_ATTR = ' target="_blank" rel="noopener"' if S.get("rezervacija_link") else ""
 MAPS_DIR = "https://www.google.com/maps/dir/?api=1&amp;destination=Hair+By+Karla+Beni%C4%87+Rijeka"
 MAPS_PLACE = "https://www.google.com/maps/place/Hair+By+Karla+Beni%C4%87/@45.3543269,14.3693448,17z/data=!4m8!3m7!1s0x4764a7f9abbe3a27:0x3bedb92742ab3d34!8m2!3d45.3543269!4d14.3693448!9m1!1b1"
@@ -788,6 +788,9 @@ def notfound_page():
     return h.replace("<head>", '<head>\n<base href="/">', 1) + LOADER + header() + main + footer()
 
 # ---------------------------------------------------------------- izrada
+# stranice koje automatski vode na drugu (Rezerviraj = Kontakt)
+REDIRECTS = {"cesta-pitanja.html": "index.html", "rezervacija.html": "kontakt.html"}
+
 def build():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -814,10 +817,13 @@ def build():
     }
     indexable = [k for k in pages if k != "404.html"]
     for p in C("podstranice")["stranice"]:
+        if p["datoteka"] in REDIRECTS: continue
         pages[p["datoteka"]], live = placeholder_page(p)
         if live: indexable.append(p["datoteka"])
-    # stara adresa: preusmjeravanje
-    pages["cesta-pitanja.html"] = f'<!doctype html><html lang="hr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{BASE}/"><meta http-equiv="refresh" content="0; url=index.html"><title>{t(S["naziv"])}</title></head><body><a href="index.html">{t(S["naziv"])}</a></body></html>\n'
+    # stare adrese: preusmjeravanje
+    for old, new in REDIRECTS.items():
+        canon = BASE + "/" + ("" if new == "index.html" else new)
+        pages[old] = f'<!doctype html><html lang="hr"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{canon}"><meta http-equiv="refresh" content="0; url={new}"><title>{t(S["naziv"])}</title></head><body><a href="{new}">{t(S["naziv"])}</a></body></html>\n'
 
     for fn, doc in pages.items():
         (OUT / fn).write_text(doc, encoding="utf-8")
